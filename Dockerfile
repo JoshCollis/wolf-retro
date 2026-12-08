@@ -52,7 +52,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 # Extraction needs separate working directories within this one layer.
 # hadolint ignore=DL3003
 RUN curl -fSL --retry 3 --connect-timeout 30 --max-time 180 \
-      https://gitlab.com/es-de/emulationstation-de/-/package_files/357718352/download \
+      https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage \
       -o /Applications/esde.AppImage && \
     echo 'abc2999a12385f85775bd3f986fa891c76b69df3791f7c12e4c783cf3c3630f5  /Applications/esde.AppImage' | sha256sum -c - && \
     chmod 0755 /Applications/esde.AppImage && \

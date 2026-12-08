@@ -9,8 +9,9 @@ wolf-plasma repositories. This does **not** relicense the image's dependencies.
   Its GoW entrypoint, device groups, NVIDIA hooks and compositor launcher remain.
   The unsafe delete-and-recreate-user hook is replaced without deleting HOME.
 - ES-DE: https://gitlab.com/es-de/emulationstation-de, MIT application plus its
-  separately licensed dependencies/themes. Official **x64 3.5.0** package file
-  357718352, SHA-256 `abc2999a12385f85775bd3f986fa891c76b69df3791f7c12e4c783cf3c3630f5`.
+  separately licensed dependencies/themes. Official **x64 3.5.0** AppImage:
+  https://packages.es-de.org/release/3.5.0/ES-DE_x64.AppImage,
+  SHA-256 `abc2999a12385f85775bd3f986fa891c76b69df3791f7c12e4c783cf3c3630f5`.
   This explicitly repairs the ARM AppImage present in the reviewed amd64 base.
   Corresponding release source: https://gitlab.com/es-de/emulationstation-de/-/tree/v3.5.0 .
 - PCSX2: https://github.com/PCSX2/pcsx2 (GPL-3.0-or-later and component notices).
